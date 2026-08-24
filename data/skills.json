@@ -1,0 +1,40 @@
+{
+  "Programming Languages": [
+    "Python", "Java", "JavaScript", "TypeScript", "C", "C++", "C#", "Go", "Golang",
+    "Rust", "Ruby", "PHP", "Swift", "Kotlin", "Scala", "R", "Dart", "MATLAB", "Perl", "Shell", "Bash"
+  ],
+  "Web Development": [
+    "HTML", "HTML5", "CSS", "CSS3", "React", "React.js", "Angular", "Vue.js", "Node.js",
+    "Express", "Express.js", "Next.js", "Nuxt.js", "Django", "Flask", "FastAPI",
+    "Spring Boot", "ASP.NET", "Laravel", "Tailwind CSS", "Bootstrap", "jQuery", "GraphQL", "REST API", "RESTful API"
+  ],
+  "Databases": [
+    "SQL", "MySQL", "PostgreSQL", "MongoDB", "SQLite", "Redis", "Oracle", "Firebase",
+    "DynamoDB", "MariaDB", "Cassandra", "Elasticsearch", "Neo4j", "Microsoft SQL Server"
+  ],
+  "Data Science & AI": [
+    "Machine Learning", "Deep Learning", "NLP", "Natural Language Processing",
+    "Computer Vision", "Artificial Intelligence", "Data Analysis", "Data Visualization",
+    "Predictive Modeling", "Feature Engineering", "Neural Networks", "Generative AI",
+    "Large Language Models", "LLM", "Prompt Engineering"
+  ],
+  "Libraries & Frameworks": [
+    "Pandas", "NumPy", "Scikit-learn", "TensorFlow", "PyTorch", "Keras", "OpenCV",
+    "NLTK", "spaCy", "Hugging Face", "SciPy", "Matplotlib", "Seaborn", "Streamlit",
+    "Plotly", "LangChain", "LlamaIndex"
+  ],
+  "Cloud & DevOps": [
+    "AWS", "Amazon Web Services", "Azure", "Google Cloud", "GCP", "Docker",
+    "Kubernetes", "CI/CD", "Jenkins", "Git", "GitHub", "GitLab", "Terraform",
+    "Linux", "Ansible", "Nginx", "Apache", "Cloudflare"
+  ],
+  "Software Engineering": [
+    "Data Structures", "Algorithms", "Object-Oriented Programming", "OOP",
+    "Microservices", "System Design", "Agile", "Scrum", "Unit Testing",
+    "Test-Driven Development", "TDD", "Design Patterns", "Git Workflow"
+  ],
+  "Tools & Platforms": [
+    "Jira", "Postman", "Figma", "Tableau", "Power BI", "Excel", "VS Code",
+    "Jupyter Notebook", "Bitbucket", "Confluence", "Docker Desktop"
+  ]
+}
